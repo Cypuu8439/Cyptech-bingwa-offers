@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b46">
+<title>Cyptech | Christmas Data Offer</title>
+<style>
+:root{--navy:#071b46;--blue:#0b3c83;--gold:#ffd45a;--red:#d91f35;--green:#13834b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Arial,Helvetica,sans-serif;color:#fff;background:radial-gradient(circle at 50% 0%,#1761a5 0,#0b2e68 42%,#061638 100%);overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;opacity:.75;background-image:radial-gradient(2px 2px at 20px 30px,#fff 98%,transparent),radial-gradient(2px 2px at 100px 150px,#fff 98%,transparent),radial-gradient(3px 3px at 180px 80px,#fff 98%,transparent),radial-gradient(2px 2px at 260px 210px,#fff 98%,transparent);background-size:300px 260px;animation:snow 12s linear infinite}
+@keyframes snow{to{background-position:0 260px}}
+.wrap{width:min(100% - 28px,850px);margin:0 auto;padding:25px 0 45px;position:relative}
+.lights{display:flex;justify-content:space-around;margin:0 auto 18px;max-width:650px;border-top:3px solid #173d58;padding-top:10px}
+.bulb{width:13px;height:19px;border-radius:50% 50% 45% 45%;background:#ffdf68;box-shadow:0 0 18px currentColor;position:relative;color:#ffdf68}
+.bulb:nth-child(3n){background:#ff5367;color:#ff5367}.bulb:nth-child(3n+1){background:#5cffb0;color:#5cffb0}.bulb:nth-child(3n+2){background:#7bd5ff;color:#7bd5ff}
+.brand{text-align:center;font-size:clamp(2.4rem,8vw,4.5rem);font-weight:1000;letter-spacing:3px;text-shadow:0 4px 0 #06244f,0 0 22px #78caff}
+.tag{text-align:center;color:#ffe18a;font-weight:bold;letter-spacing:3px;margin-top:-5px}
+.panel{margin:28px auto 0;max-width:690px;text-align:center;padding:clamp(22px,5vw,42px);border:2px solid rgba(255,220,112,.9);border-radius:28px;background:linear-gradient(145deg,rgba(8,43,99,.96),rgba(3,19,53,.97));box-shadow:0 0 35px #2b8bd566,inset 0 0 25px #ffffff0d;position:relative}
+.panel:before,.panel:after{content:"✦";position:absolute;color:var(--gold);font-size:35px;text-shadow:0 0 15px var(--gold)}.panel:before{top:12px;left:18px}.panel:after{right:18px;bottom:12px}
+.kicker{display:inline-block;background:var(--red);padding:10px 22px;border-radius:30px;font-weight:900;letter-spacing:2px;box-shadow:0 5px 0 #8d1021}
+h1{font-size:clamp(2rem,7vw,3.7rem);line-height:1.05;margin:22px 0 10px;color:#fff;text-shadow:0 4px 0 #7b1721,0 0 18px #ffcf57}
+.subtitle{color:#ffe59a;font-weight:800;letter-spacing:1px}
+.offer{margin:25px auto 12px;max-width:490px;padding:22px 15px;border-radius:22px;background:linear-gradient(135deg,#fff2bd,#ffcf54);color:#08285a;box-shadow:0 8px 0 #b67a20,0 0 25px #ffd45a66}
+.amount{font-size:clamp(4rem,15vw,7rem);font-weight:1000;line-height:.95}
+.price{font-size:clamp(1.8rem,7vw,3rem);font-weight:1000;margin-top:8px}.valid{font-weight:900;color:#8d1a25;margin-top:7px}
+.details{display:grid;gap:12px;text-align:left;max-width:510px;margin:26px auto;font-size:clamp(1rem,3vw,1.12rem);line-height:1.45}
+.details div{display:flex;gap:11px;align-items:flex-start}.check{color:#69f0a4;font-size:1.3rem;font-weight:900}
+.pay{display:inline-block;margin:8px auto 0;padding:17px 30px;border-radius:50px;background:linear-gradient(#ff5968,#c90028);border:2px solid #ffe17a;color:white;text-decoration:none;font-size:clamp(1.05rem,4vw,1.35rem);font-weight:1000;letter-spacing:.5px;box-shadow:0 6px 0 #790d24,0 0 22px #ff405d88;transition:.15s}
+.pay:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.note{font-size:.88rem;color:#d6e8ff;margin-top:18px}
+.welcome{max-width:690px;margin:18px auto 0;padding:14px 18px;border:1px solid #7cc8ff66;border-radius:16px;background:linear-gradient(100deg,#ffffff14,#ffffff08);display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 8px 25px #00102e55;backdrop-filter:blur(8px)}
+.welcome-title{font-weight:900;font-size:clamp(1rem,3vw,1.2rem);color:#fff}
+.clock-wrap{text-align:right;white-space:nowrap}
+.clock-label{font-size:.7rem;color:#bfe5ff;letter-spacing:1.5px;font-weight:800}
+#kenyaClock{font-size:clamp(1.05rem,4vw,1.45rem);font-weight:900;color:#ffe18a;font-variant-numeric:tabular-nums}
+#kenyaDate{font-size:.76rem;color:#d7eaff;margin-top:2px}
+.footer{text-align:center;margin-top:28px;color:#ffe18a;font-weight:bold;letter-spacing:1px}
+.decor{display:flex;justify-content:space-between;align-items:center;max-width:690px;margin:20px auto 0;font-size:clamp(2rem,8vw,3.8rem);filter:drop-shadow(0 0 12px #ffcf58)}
+@media(max-width:480px){.welcome{align-items:flex-start}.wrap{width:min(100% - 18px,850px);padding-top:15px}.panel{border-radius:20px}.details{margin:20px auto}.decor{margin-top:14px}}
+</style>
+</head>
+<body>
+<div class="snow"></div>
+<main class="wrap">
+  <div class="lights" aria-hidden="true">
+    <span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span><span class="bulb"></span>
+  </div>
+  <header>
+    <div class="brand">✦ CYPTECH ✦</div>
+    <div class="tag">CONNECT • PAY • ENJOY</div>
+  </header>
+  <section class="welcome" aria-label="Welcome and live Kenyan time">
+    <div class="welcome-title">👋 Welcome to Cyptech!</div>
+    <div class="clock-wrap">
+      <div class="clock-label">KENYA LIVE TIME · EAT</div>
+      <div id="kenyaClock">--:--:--</div>
+      <div id="kenyaDate">Loading date…</div>
+    </div>
+  </section>
+  <div class="decor" aria-hidden="true"><span>🎄</span><span>🎁</span><span>❄️</span><span>🎄</span></div>
+  <section class="panel">
+    <div class="kicker">🎄 CHRISTMAS SPECIAL OFFER 🎄</div>
+    <h1>SEASON OF<br>GIVING!</h1>
+    <div class="subtitle">STAY CONNECTED THIS CHRISTMAS</div>
+    <div class="offer">
+      <div class="amount">1 GB</div>
+      <div class="price">KSh 34 ONLY</div>
+      <div class="valid">VALID FOR 24 HOURS</div>
+    </div>
+    <div class="details">
+      <div><span class="check">✓</span><span>Buy as many times as you need.</span></div>
+      <div><span class="check">✓</span><span>Data will be sent to the phone number used for payment.</span></div>
+      <div><span class="check">✓</span><span>Quick and convenient payment.</span></div>
+    </div>
+    <!-- Replace the # below with your actual payment URL when ready. -->
+    <a class="pay" id="payButton" href="#" aria-label="Click here to pay 34 Kenyan shillings">CLICK HERE TO PAY KSh 34</a>
+    <div class="note">Tap the button to proceed with payment.</div>
+  </section>
+  <div class="decor" aria-hidden="true"><span>❄️</span><span>✨</span><span>🎀</span><span>✨</span><span>❄️</span></div>
+  <footer class="footer">MERRY CHRISTMAS &amp; HAPPY NEW YEAR<br><br>POWERED BY CYPTECH</footer>
+</main>
+<script>
+  // Add your payment link between the quotation marks below.
+  const PAYMENT_LINK = "https://pay.payhost.eu.cc/pay/kc";
+  const button = document.getElementById("payButton");
+  if (PAYMENT_LINK) button.href = PAYMENT_LINK;
+  else button.addEventListener("click", function(event) {
+    event.preventDefault();
+    alert("Cyptech payment link will be added soon.");
+  });
+
+  // Live East Africa Time (Kenya, UTC+3), using the visitor's device clock.
+  function updateKenyaClock() {
+    const now = new Date();
+    const time = new Intl.DateTimeFormat("en-KE", {
+      timeZone: "Africa/Nairobi",
+      hour: "2-digit", minute: "2-digit", second: "2-digit",
+      hour12: true
+    }).format(now);
+    const date = new Intl.DateTimeFormat("en-KE", {
+      timeZone: "Africa/Nairobi",
+      weekday: "long", day: "numeric", month: "long", year: "numeric"
+    }).format(now);
+    document.getElementById("kenyaClock").textContent = time;
+    document.getElementById("kenyaDate").textContent = date;
+  }
+  updateKenyaClock();
+  setInterval(updateKenyaClock, 1000);
+</script>
+</body>
+</html>
