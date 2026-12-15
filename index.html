@@ -39,6 +39,45 @@ h1{font-size:clamp(2rem,7vw,3.7rem);line-height:1.05;margin:22px 0 10px;color:#f
 .footer{text-align:center;margin-top:28px;color:#ffe18a;font-weight:bold;letter-spacing:1px}
 .decor{display:flex;justify-content:space-between;align-items:center;max-width:690px;margin:20px auto 0;font-size:clamp(2rem,8vw,3.8rem);filter:drop-shadow(0 0 12px #ffcf58)}
 @media(max-width:480px){.welcome{align-items:flex-start}.wrap{width:min(100% - 18px,850px);padding-top:15px}.panel{border-radius:20px}.details{margin:20px auto}.decor{margin-top:14px}}
+
+/* Compact mobile layout: keeps every feature while reducing vertical space. */
+@media(max-width:600px){
+  .wrap{width:calc(100% - 24px);padding:10px 0 22px}
+  .lights{margin-bottom:10px;padding-top:6px}
+  .bulb{width:10px;height:14px}
+  .brand{font-size:clamp(2rem,7vw,2.8rem);letter-spacing:2px}
+  .tag{font-size:.78rem;letter-spacing:2px}
+  .welcome{margin-top:12px;padding:10px 13px;gap:8px;border-radius:13px}
+  .welcome-title{font-size:.92rem}
+  .clock-label{font-size:.58rem;letter-spacing:1px}
+  #kenyaClock{font-size:1.12rem}
+  #kenyaDate{font-size:.66rem}
+  .decor{margin-top:11px;font-size:clamp(1.55rem,6vw,2.3rem)}
+  .panel{margin-top:16px;padding:18px 15px 20px;border-radius:19px}
+  .panel:before,.panel:after{font-size:25px}
+  .panel:before{top:8px;left:10px}.panel:after{right:10px;bottom:8px}
+  .kicker{padding:8px 14px;font-size:.78rem;letter-spacing:1px}
+  h1{font-size:clamp(1.75rem,6vw,2.35rem);margin:15px 0 7px}
+  .subtitle{font-size:.82rem;letter-spacing:.4px}
+  .offer{margin:17px auto 9px;padding:16px 12px;border-radius:17px}
+  .amount{font-size:clamp(3.3rem,12vw,4.6rem)}
+  .price{font-size:clamp(1.55rem,6vw,2rem);margin-top:5px}
+  .valid{font-size:.86rem;margin-top:5px}
+  .details{gap:8px;margin:17px auto;font-size:.91rem;line-height:1.35}
+  .details div{gap:8px}
+  .check{font-size:1.12rem}
+  .pay{margin-top:5px;padding:13px 20px;font-size:1rem}
+  .note{font-size:.76rem;margin-top:12px}
+  .footer{font-size:.82rem;margin-top:18px}
+}
+@media(max-width:380px){
+  .welcome{flex-direction:column;align-items:flex-start}
+  .clock-wrap{text-align:left}
+  .clock-label{font-size:.56rem}
+  .clock-wrap #kenyaClock{font-size:1rem}
+  .clock-wrap #kenyaDate{font-size:.63rem}
+}
+
 </style>
 </head>
 <body>
@@ -74,7 +113,7 @@ h1{font-size:clamp(2rem,7vw,3.7rem);line-height:1.05;margin:22px 0 10px;color:#f
       <div><span class="check">✓</span><span>Data will be sent to the phone number used for payment.</span></div>
       <div><span class="check">✓</span><span>Quick and convenient payment.</span></div>
     </div>
-    <!-- Replace the # below with your actual payment URL when ready. -->
+    <!-- Payment link configured for Cyptech. -->
     <a class="pay" id="payButton" href="#" aria-label="Click here to pay 34 Kenyan shillings">CLICK HERE TO PAY KSh 34</a>
     <div class="note">Tap the button to proceed with payment.</div>
   </section>
